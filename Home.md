@@ -1,4 +1,4 @@
-Welcome to the rahat-platform wiki!
+**Welcome to the rahat-platform wiki!**
 
 **Rahat**, which means *"relief"* in Nepali, is an innovative financial access platform based on open-source blockchain technology. Its primary objective is to provide support to vulnerable communities, enhancing their resilience against the adverse effects of climate-related shocks. Through a decentralized and transparent financial access system, Rahat effectively manages and oversees the flow of transactions in cash distribution projects, ensuring end-to-end transparency among diverse local communities.  
 
